@@ -17,7 +17,7 @@ export function Navigation() {
         <div className="flex items-center justify-between h-20">
           <div className="flex items-center gap-3">
             <img 
-              src="attached_assets/logonewz_1760538162641.jpg" 
+              src="/attached_assets/favicon-logo_1760538242290.png" 
               alt="Velaris AI" 
               className="w-14 h-14 md:w-16 md:h-16"
             />
