@@ -1,5 +1,5 @@
 import { motion, useInView } from "framer-motion";
-import { useRef, useState } from "react";
+import { useRef, useState, useEffect } from "react";
 import { Cpu, Network, Layers, Activity } from "lucide-react";
 
 const demoIcons = [
@@ -13,6 +13,14 @@ export function InteractiveDemoSection() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const checkMobile = () => setIsMobile(window.innerWidth < 768);
+    checkMobile();
+    window.addEventListener('resize', checkMobile);
+    return () => window.removeEventListener('resize', checkMobile);
+  }, []);
 
   return (
     <section ref={ref} className="py-24 md:py-32 bg-gradient-to-b from-black via-[#191F99]/5 to-black">
@@ -21,23 +29,23 @@ export function InteractiveDemoSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-12 md:mb-16"
         >
-          <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">
+          <h2 className="text-2xl md:text-5xl font-bold text-white mb-4 md:mb-6">
             Autonomous Yield Optimization
           </h2>
-          <p className="text-lg text-gray-400 max-w-2xl mx-auto">
+          <p className="text-base md:text-lg text-gray-400 max-w-2xl mx-auto">
             Experience the power of AI-driven yield strategies
           </p>
         </motion.div>
 
-        <div className="relative max-w-5xl mx-auto">
-          <div className="relative h-96 flex items-center justify-center">
+        <div className="relative max-w-5xl mx-auto px-4">
+          <div className="relative h-72 md:h-96 flex items-center justify-center">
             <div className="absolute inset-0 bg-gradient-radial from-[#191F99]/20 via-transparent to-transparent" />
             
             {demoIcons.map((item, index) => {
               const angle = (index * (Math.PI * 2)) / demoIcons.length;
-              const radius = 180;
+              const radius = isMobile ? 100 : 180;
               const x = Math.cos(angle) * radius;
               const y = Math.sin(angle) * radius;
 
@@ -63,8 +71,8 @@ export function InteractiveDemoSection() {
                 >
                   <div className="relative">
                     <div className="absolute inset-0 bg-[#191F99] blur-2xl opacity-0 group-hover:opacity-60 transition-opacity" />
-                    <div className="relative w-24 h-24 rounded-2xl bg-gradient-to-br from-[#191F99] to-[#2D35CC] flex items-center justify-center border border-[#191F99]/50">
-                      <item.Icon className="w-12 h-12 text-white" />
+                    <div className="relative w-16 h-16 md:w-24 md:h-24 rounded-xl md:rounded-2xl bg-gradient-to-br from-[#191F99] to-[#2D35CC] flex items-center justify-center border border-[#191F99]/50">
+                      <item.Icon className="w-8 h-8 md:w-12 md:h-12 text-white" />
                     </div>
                   </div>
                   
@@ -88,8 +96,8 @@ export function InteractiveDemoSection() {
               transition={{ duration: 0.8, delay: 0.4 }}
               className="relative z-10 text-center"
             >
-              <div className="w-32 h-32 rounded-full bg-gradient-to-br from-[#191F99] to-[#2D35CC] flex items-center justify-center">
-                <div className="text-3xl font-bold text-white">AI</div>
+              <div className="w-24 h-24 md:w-32 md:h-32 rounded-full bg-gradient-to-br from-[#191F99] to-[#2D35CC] flex items-center justify-center">
+                <div className="text-2xl md:text-3xl font-bold text-white">AI</div>
               </div>
             </motion.div>
           </div>

@@ -14,7 +14,7 @@ export function HeroSection() {
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-black pt-20">
       <div className="absolute inset-0 bg-gradient-to-b from-[#191F99]/10 via-transparent to-transparent" />
       
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+      <div className="absolute inset-0 overflow-hidden pointer-events-none hidden md:block">
         {floatingIcons.map(({ Icon, delay, x, y }, index) => (
           <motion.div
             key={index}
@@ -34,7 +34,7 @@ export function HeroSection() {
               ease: "easeInOut",
             }}
           >
-            <Icon className="w-16 h-16 md:w-24 md:h-24 text-[#191F99]" />
+            <Icon className="w-24 h-24 text-[#191F99]" />
           </motion.div>
         ))}
       </div>
