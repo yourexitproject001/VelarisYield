@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import logoImage from "@assets/favicon-logo_1760538242290.png";
 
 export function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -17,7 +18,7 @@ export function Navigation() {
         <div className="flex items-center justify-between h-20">
           <div className="flex items-center gap-3">
             <img 
-              src="/attached_assets/favicon-logo_1760538242290.png" 
+              src={logoImage} 
               alt="Velaris AI" 
               className="w-14 h-14 md:w-16 md:h-16"
             />

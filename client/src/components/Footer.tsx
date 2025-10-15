@@ -1,4 +1,5 @@
 import { Twitter, Github, MessageCircle, Send } from "lucide-react";
+import logoImage from "@assets/favicon-logo_1760538242290.png";
 
 export function Footer() {
   const footerLinks = {
@@ -42,7 +43,7 @@ export function Footer() {
           <div className="col-span-2 md:col-span-4 lg:col-span-1">
             <div className="flex items-center gap-3 mb-6">
               <img 
-                src="/attached_assets/favicon-logo_1760538242290.png" 
+                src={logoImage} 
                 alt="Velaris AI" 
                 className="w-12 h-12"
               />
