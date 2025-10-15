@@ -32,7 +32,7 @@ export function Footer() {
     { Icon: Twitter, href: "#", label: "Twitter", testId: "link-twitter" },
     { Icon: Github, href: "#", label: "GitHub", testId: "link-github" },
     { Icon: MessageCircle, href: "#", label: "Discord", testId: "link-discord" },
-    { Icon: Send, href: "#", label: "Telegram", testId: "link-telegram" },
+    { Icon: Send, href: "https://t.me/VelarisAI", label: "Telegram", testId: "link-telegram" },
   ];
 
   return (
@@ -40,10 +40,12 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-6 md:px-8 py-16">
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 lg:gap-12 mb-12">
           <div className="col-span-2 md:col-span-4 lg:col-span-1">
-            <div className="flex items-center gap-2 mb-6">
-              <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-[#191F99] to-[#2D35CC] flex items-center justify-center">
-                <span className="text-white font-bold text-xl">V</span>
-              </div>
+            <div className="flex items-center gap-3 mb-6">
+              <img 
+                src="/attached_assets/velaris-logo-ai_1760537801812.png" 
+                alt="Velaris AI" 
+                className="w-12 h-12"
+              />
               <span className="text-xl font-bold text-white">Velaris AI</span>
             </div>
             <p className="text-gray-400 mb-6 max-w-xs">

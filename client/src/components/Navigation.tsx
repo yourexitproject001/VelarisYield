@@ -1,6 +1,5 @@
 import { useState } from "react";
-import { Button } from "@/components/ui/button";
-import { Menu, X, Zap } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 export function Navigation() {
@@ -15,12 +14,14 @@ export function Navigation() {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 backdrop-blur-lg bg-black/90 border-b border-gray-800">
       <div className="max-w-7xl mx-auto px-6 md:px-8">
-        <div className="flex items-center justify-between h-18">
-          <div className="flex items-center gap-2">
-            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-[#191F99] to-[#2D35CC] flex items-center justify-center">
-              <Zap className="w-6 h-6 text-white" />
-            </div>
-            <span className="text-xl font-bold text-white">Velaris AI</span>
+        <div className="flex items-center justify-between h-20">
+          <div className="flex items-center gap-3">
+            <img 
+              src="/attached_assets/velaris-logo-ai_1760537801812.png" 
+              alt="Velaris AI" 
+              className="w-14 h-14 md:w-16 md:h-16"
+            />
+            <span className="text-2xl md:text-3xl font-bold text-white">Velaris AI</span>
           </div>
 
           <div className="hidden md:flex items-center gap-8">
@@ -29,24 +30,11 @@ export function Navigation() {
                 key={item.name}
                 href={item.href}
                 data-testid={`link-nav-${item.name.toLowerCase().replace(/\s+/g, '-')}`}
-                className="text-gray-300 hover:text-white transition-colors"
+                className="text-gray-300 hover:text-white transition-colors text-lg"
               >
                 {item.name}
               </a>
             ))}
-            <Button
-              variant="outline"
-              className="border-[#191F99] text-[#191F99]"
-              data-testid="button-connect-wallet"
-            >
-              Connect Wallet
-            </Button>
-            <Button
-              className="bg-[#191F99] text-white"
-              data-testid="button-get-started-nav"
-            >
-              Get Started
-            </Button>
           </div>
 
           <button
@@ -54,7 +42,7 @@ export function Navigation() {
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             data-testid="button-mobile-menu-toggle"
           >
-            {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            {mobileMenuOpen ? <X className="w-7 h-7" /> : <Menu className="w-7 h-7" />}
           </button>
         </div>
       </div>
@@ -74,25 +62,12 @@ export function Navigation() {
                   key={item.name}
                   href={item.href}
                   data-testid={`link-mobile-${item.name.toLowerCase().replace(/\s+/g, '-')}`}
-                  className="block text-gray-300 hover:text-white transition-colors"
+                  className="block text-gray-300 hover:text-white transition-colors text-lg"
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   {item.name}
                 </a>
               ))}
-              <Button
-                variant="outline"
-                className="w-full border-[#191F99] text-[#191F99]"
-                data-testid="button-connect-wallet-mobile"
-              >
-                Connect Wallet
-              </Button>
-              <Button
-                className="w-full bg-[#191F99] text-white"
-                data-testid="button-get-started-mobile"
-              >
-                Get Started
-              </Button>
             </div>
           </motion.div>
         )}

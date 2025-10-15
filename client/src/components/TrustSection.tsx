@@ -77,18 +77,12 @@ export function TrustSection() {
         >
           <div className="text-center">
             <Shield className="w-16 h-16 text-[#191F99] mx-auto mb-6" />
-            <h3 className="text-2xl font-bold text-white mb-4">Audited by Top Security Firms</h3>
-            <p className="text-gray-400 mb-8 max-w-2xl mx-auto">
-              Our smart contracts have been thoroughly audited by industry-leading security firms
-              to ensure the highest level of protection for your assets.
+            <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">Built for BSC DeFi</h3>
+            <p className="text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto">
+              Velaris AI is purpose-built for Binance Smart Chain, leveraging the network's speed and low costs
+              to maximize your yield potential. Our autonomous system works 24/7, monitoring hundreds of protocols
+              and executing strategies with precision timing to capture the best opportunities in the BSC ecosystem.
             </p>
-            <div className="flex flex-wrap justify-center gap-8 opacity-60">
-              {["CertiK", "PeckShield", "SlowMist", "Hacken"].map((auditor) => (
-                <div key={auditor} className="text-gray-500 font-semibold" data-testid={`auditor-${auditor.toLowerCase()}`}>
-                  {auditor}
-                </div>
-              ))}
-            </div>
           </div>
         </motion.div>
       </div>

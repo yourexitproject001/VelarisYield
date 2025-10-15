@@ -84,16 +84,16 @@ export function MetricsSection() {
           initial={{ opacity: 0 }}
           animate={isInView ? { opacity: 1 } : {}}
           transition={{ duration: 0.6, delay: 0.6 }}
-          className="mt-16 text-center"
+          className="mt-16 text-center max-w-4xl mx-auto"
         >
-          <p className="text-gray-500 mb-8">Trusted by Leading Exchanges, Wallets, and Builders</p>
-          <div className="flex flex-wrap justify-center items-center gap-12 opacity-50">
-            {["Binance", "Trust Wallet", "PancakeSwap", "Venus Protocol"].map((partner) => (
-              <div key={partner} className="text-gray-600 font-semibold text-lg" data-testid={`partner-${partner.toLowerCase().replace(/\s+/g, '-')}`}>
-                {partner}
-              </div>
-            ))}
-          </div>
+          <h3 className="text-2xl md:text-3xl font-bold text-white mb-6">
+            Why Choose Velaris AI?
+          </h3>
+          <p className="text-gray-400 text-lg leading-relaxed">
+            Velaris AI combines cutting-edge artificial intelligence with deep DeFi expertise to deliver
+            autonomous yield optimization on Binance Smart Chain. Our platform continuously analyzes market
+            conditions, executes optimal strategies, and compounds your returns—all while you sleep.
+          </p>
         </motion.div>
       </div>
     </section>
