@@ -30,7 +30,7 @@ export function Footer() {
   };
 
   const socialLinks = [
-    { Icon: Twitter, href: "#", label: "Twitter", testId: "link-twitter" },
+    { Icon: Twitter, href: "https://x.com/Velarisx402", label: "Twitter", testId: "link-twitter" },
     { Icon: Github, href: "#", label: "GitHub", testId: "link-github" },
     { Icon: MessageCircle, href: "#", label: "Discord", testId: "link-discord" },
     { Icon: Send, href: "https://t.me/VelarisAI", label: "Telegram", testId: "link-telegram" },
@@ -44,13 +44,13 @@ export function Footer() {
             <div className="flex items-center gap-3 mb-6">
               <img 
                 src={logoImage} 
-                alt="Velaris AI" 
+                alt="VelarisX402" 
                 className="w-12 h-12"
               />
-              <span className="text-xl font-bold text-white">Velaris AI</span>
+              <span className="text-xl font-bold text-white">VelarisX402</span>
             </div>
             <p className="text-gray-400 mb-6 max-w-xs">
-              Your autonomous yield partner on Binance Smart Chain. Powered by AI, secured by audits.
+              Your autonomous yield partner on Solana. Powered by x402 internet-native payment protocol.
             </p>
             <div className="flex gap-4">
               {socialLinks.map(({ Icon, href, label, testId }) => (
@@ -90,10 +90,10 @@ export function Footer() {
         <div className="pt-8 border-t border-gray-800">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-gray-500 text-sm">
-              © 2025 Velaris AI. All rights reserved.
+              © 2025 VelarisX402. All rights reserved.
             </p>
             <p className="text-gray-500 text-sm">
-              Built on Binance Smart Chain
+              Built on Solana
             </p>
           </div>
         </div>

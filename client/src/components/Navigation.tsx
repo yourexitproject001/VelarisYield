@@ -19,10 +19,10 @@ export function Navigation() {
           <div className="flex items-center gap-3">
             <img 
               src={logoImage} 
-              alt="Velaris AI" 
+              alt="VelarisX402" 
               className="w-14 h-14 md:w-16 md:h-16"
             />
-            <span className="text-2xl md:text-3xl font-bold text-white">Velaris AI</span>
+            <span className="text-2xl md:text-3xl font-bold text-white">VelarisX402</span>
           </div>
 
           <div className="hidden md:flex items-center gap-8">

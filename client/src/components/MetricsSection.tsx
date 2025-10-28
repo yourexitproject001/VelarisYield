@@ -87,11 +87,11 @@ export function MetricsSection() {
           className="mt-16 text-center max-w-4xl mx-auto"
         >
           <h3 className="text-2xl md:text-3xl font-bold text-white mb-6">
-            Why Choose Velaris AI?
+            Why Choose VelarisX402?
           </h3>
           <p className="text-gray-400 text-lg leading-relaxed">
-            Velaris AI combines cutting-edge artificial intelligence with deep DeFi expertise to deliver
-            autonomous yield optimization on Binance Smart Chain. Our platform continuously analyzes market
+            VelarisX402 combines cutting-edge artificial intelligence with deep DeFi expertise and x402 internet-native payment protocol to deliver
+            autonomous yield optimization on Solana. Our platform continuously analyzes market
             conditions, executes optimal strategies, and compounds your returns—all while you sleep.
           </p>
         </motion.div>

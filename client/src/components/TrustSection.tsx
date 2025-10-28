@@ -77,11 +77,11 @@ export function TrustSection() {
         >
           <div className="text-center">
             <Shield className="w-16 h-16 text-[#191F99] mx-auto mb-6" />
-            <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">Built for BSC DeFi</h3>
+            <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">Built for Solana DeFi</h3>
             <p className="text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto">
-              Velaris AI is purpose-built for Binance Smart Chain, leveraging the network's speed and low costs
+              VelarisX402 is purpose-built for Solana, leveraging x402 internet-native payment protocol along with the network's blazing speed and low costs
               to maximize your yield potential. Our autonomous system works 24/7, monitoring hundreds of protocols
-              and executing strategies with precision timing to capture the best opportunities in the BSC ecosystem.
+              and executing strategies with precision timing to capture the best opportunities in the Solana ecosystem.
             </p>
           </div>
         </motion.div>

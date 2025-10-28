@@ -60,7 +60,7 @@ export function HeroSection() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="text-lg md:text-xl text-gray-400 mb-12 max-w-3xl mx-auto"
         >
-          Maximize your returns on Binance Smart Chain with AI-powered yield optimization.
+          Maximize your returns on Solana with AI-powered yield optimization and x402 internet-native payment protocol.
           Let our autonomous system work 24/7 to find the best opportunities for you.
         </motion.p>
 
@@ -98,7 +98,7 @@ export function HeroSection() {
             { label: "APY", value: "127%", color: "text-green-400" },
             { label: "TVL", value: "$24M", color: "text-blue-400" },
             { label: "Users", value: "15K+", color: "text-purple-400" },
-            { label: "Chains", value: "BSC", color: "text-yellow-400" },
+            { label: "Chains", value: "Solana", color: "text-yellow-400" },
           ].map((stat, index) => (
             <motion.div
               key={stat.label}

@@ -34,8 +34,8 @@ export function CTASection() {
               transition={{ duration: 0.6, delay: 0.3 }}
               className="text-lg md:text-xl text-white/90 mb-10 max-w-2xl mx-auto"
             >
-              Join thousands of users already earning optimized returns with Velaris AI.
-              Start your autonomous yield journey today.
+              Join thousands of users already earning optimized returns with VelarisX402.
+              Start your autonomous yield journey powered by x402 protocol today.
             </motion.p>
             <motion.div
               initial={{ opacity: 0, y: 20 }}
