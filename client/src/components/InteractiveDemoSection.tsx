@@ -111,7 +111,7 @@ export function InteractiveDemoSection() {
         >
           <p className="text-gray-400 max-w-3xl mx-auto">
             Our AI core continuously analyzes market conditions, protocol performance, and risk factors
-            to execute optimal yield strategies across multiple DeFi protocols on BSC.
+            to execute optimal yield strategies across multiple DeFi protocols on Solana using x402 payment protocol.
           </p>
         </motion.div>
       </div>

@@ -2,7 +2,7 @@
 
 ## Overview
 
-VelarisX402 is an autonomous yield optimization platform designed for Solana blockchain, integrating the x402 internet-native payment protocol. The application provides AI-powered DeFi yield strategies with a focus on security, performance, and user experience. Built as a full-stack web application, it features a modern React frontend with a BNB Chain-inspired dark design aesthetic and an Express.js backend prepared for database integration.
+VelarisX402 is an autonomous yield optimization platform designed for Solana blockchain, integrating the x402 internet-native payment protocol. The application provides AI-powered DeFi yield strategies with a focus on security, performance, and user experience. Built as a full-stack web application, it features a modern React frontend with a dark, sophisticated design aesthetic and an Express.js backend prepared for database integration.
 
 ## User Preferences
 
@@ -21,8 +21,8 @@ Preferred communication style: Simple, everyday language.
 - **Animations:** Framer Motion for interactive animations and transitions
 
 **Design System:**
-- Dark-mode-first approach with BNB Chain-inspired aesthetics
-- Primary color: `#191F99` (BNB Chain blue)
+- Dark-mode-first approach with sophisticated, modern aesthetics
+- Primary color: `#191F99` (Deep blue for trust and technology)
 - Custom color palette defined in CSS variables supporting both light and dark themes
 - Typography: Roboto font family
 - Component library built on Radix UI primitives for accessibility

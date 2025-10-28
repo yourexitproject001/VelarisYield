@@ -1,7 +1,7 @@
 # VelarisX402 Design Guidelines
 
 ## Design Approach
-**BNB Chain-Inspired Design** for VelarisX402's autonomous yield platform on Solana with x402 internet-native payment protocol. The design emphasizes trust, technological sophistication, and seamless user experience with strategic 3D animations using Lucide icons.
+**Modern Solana-Native Design** for VelarisX402's autonomous yield platform with x402 internet-native payment protocol integration. The design emphasizes trust, technological sophistication, and seamless user experience with strategic 3D animations using Lucide icons, optimized for Solana's high-speed DeFi ecosystem.
 
 ## Core Design Elements
 

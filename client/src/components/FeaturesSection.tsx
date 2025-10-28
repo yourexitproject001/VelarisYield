@@ -7,7 +7,7 @@ const features = [
   {
     icon: Zap,
     title: "Lightning Fast",
-    description: "Execute yield strategies in milliseconds with our optimized smart contracts on BSC.",
+    description: "Execute yield strategies in milliseconds with our optimized smart contracts on Solana.",
   },
   {
     icon: Target,

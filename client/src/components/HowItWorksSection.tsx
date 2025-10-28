@@ -6,7 +6,7 @@ const steps = [
   {
     icon: Wallet,
     title: "Connect Your Wallet",
-    description: "Link your BSC wallet in seconds. No registration or KYC required.",
+    description: "Link your Solana wallet in seconds. No registration or KYC required.",
   },
   {
     icon: Cpu,
