@@ -1,7 +1,7 @@
-# Velaris AI Design Guidelines
+# VelarisX402 Design Guidelines
 
 ## Design Approach
-**BNB Chain-Inspired Design** for Velaris AI's autonomous yield platform. The design emphasizes trust, technological sophistication, and seamless user experience with strategic 3D animations using Lucide icons.
+**BNB Chain-Inspired Design** for VelarisX402's autonomous yield platform on Solana with x402 internet-native payment protocol. The design emphasizes trust, technological sophistication, and seamless user experience with strategic 3D animations using Lucide icons.
 
 ## Core Design Elements
 
@@ -30,7 +30,7 @@
 ### B. Typography
 
 **Font Stack:**
-- Primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, system-ui, sans-serif
+- Primary: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif
 - Already configured in index.css
 
 **Type Scale:**
@@ -64,7 +64,7 @@
 **Navigation Bar:**
 - Fixed header with backdrop blur: `backdrop-blur-lg bg-black/90 border-b border-gray-800`
 - Height: 72px
-- Logo on left (Velaris AI with icon)
+- Logo on left (VelarisX402 with icon)
 - Navigation links in center/right: Features, How It Works, About
 - CTA buttons: "Connect Wallet" (outline) and "Get Started" (primary)
 - Mobile: Hamburger menu with slide-in overlay
@@ -73,7 +73,7 @@
 **Hero Section:**
 - Full viewport height (min-h-screen) with centered content
 - Large animated headline: "Your Autonomous Yield Partner"
-- Subtitle: "Maximize your returns on Binance Smart Chain with AI-powered yield optimization"
+- Subtitle: "Maximize your returns on Solana with AI-powered yield optimization and x402 internet-native payment protocol"
 - Dual CTA buttons: "Get Started" (solid blue) + "Learn More" (outline white)
 - Background: Animated 3D geometric shapes using Lucide icons (subtle, non-distracting)
 - 3D animated Lucide icons: Zap, TrendingUp, Shield, BarChart3 floating with rotation

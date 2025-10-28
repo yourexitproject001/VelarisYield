@@ -1,8 +1,8 @@
-# Velaris AI - Autonomous Yield Platform
+# VelarisX402 - Autonomous Yield Platform
 
 ## Overview
 
-Velaris AI is an autonomous yield optimization platform designed for Binance Smart Chain (BSC). The application provides AI-powered DeFi yield strategies with a focus on security, performance, and user experience. Built as a full-stack web application, it features a modern React frontend with a BNB Chain-inspired dark design aesthetic and an Express.js backend prepared for database integration.
+VelarisX402 is an autonomous yield optimization platform designed for Solana blockchain, integrating the x402 internet-native payment protocol. The application provides AI-powered DeFi yield strategies with a focus on security, performance, and user experience. Built as a full-stack web application, it features a modern React frontend with a BNB Chain-inspired dark design aesthetic and an Express.js backend prepared for database integration.
 
 ## User Preferences
 
@@ -24,7 +24,7 @@ Preferred communication style: Simple, everyday language.
 - Dark-mode-first approach with BNB Chain-inspired aesthetics
 - Primary color: `#191F99` (BNB Chain blue)
 - Custom color palette defined in CSS variables supporting both light and dark themes
-- Typography: Inter font family
+- Typography: Roboto font family
 - Component library built on Radix UI primitives for accessibility
 - Responsive design with mobile-first approach
 
@@ -119,7 +119,19 @@ Preferred communication style: Simple, everyday language.
 - **@hookform/resolvers:** Integration between React Hook Form and Zod
 
 ### Future Integration Points
-- Web3 wallet connection (for BSC/BNB Chain)
-- DeFi protocol integrations
+- Web3 wallet connection (for Solana)
+- x402 internet-native payment protocol integration
+- DeFi protocol integrations on Solana
 - AI/ML services for yield optimization
 - Real-time data feeds for crypto markets
+
+## Platform Concept
+
+VelarisX402 leverages the x402 internet-native payment protocol to provide seamless, autonomous yield optimization on the Solana blockchain. The platform combines AI-driven strategies with the speed and low costs of Solana to maximize user returns in the DeFi ecosystem.
+
+### Key Features
+- **Autonomous Yield Optimization:** AI-powered strategies that work 24/7
+- **x402 Protocol Integration:** Internet-native payment protocol for seamless transactions
+- **Solana-Native:** Built for Solana's high-speed, low-cost infrastructure
+- **Non-Custodial:** Users maintain full control of their assets
+- **Security-First:** Audited smart contracts and transparent operations
